@@ -14,7 +14,7 @@ Arquitectura cliente-servidor desacoplada:
 ```bash
 cd backend
 python3 -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+.\.venv\Scripts\Activate.ps1        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
 ```
@@ -43,9 +43,3 @@ Abrí http://localhost:5173 con el backend ya corriendo.
 ## Integrantes
 
 Pavoni Nicolás · Bru Santiago · Besson Tomás · Espeche Axel
-
-## Estado
-
-- [x] Etapa A — Backend FastAPI (procesamiento + API + tests)
-- [x] Etapa B — Frontend React (UI + consumo de API)
-- [ ] Etapa C — Docker, despliegue, descarga full-res y más tests
